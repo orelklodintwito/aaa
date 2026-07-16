@@ -1,0 +1,282 @@
+[
+  {
+    "id": "flow1_open_001",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "OPEN",
+    "question": "מה זו בכלל מערכת הפעלה מודרנית?",
+    "answer": "מערכת הפעלה מודרנית היא מערכת תוכנה מקיפה (Software Ecosystem) המהווה שכבת תיווך (Abstraction Layer) בין החומרה לבין המשתמשים או היישומים. היא כוללת את ה־Kernel, תוכניות מערכת, ספריות מערכת, ממשקי משתמש (GUI/CLI) וכלי שירות. תפקידה הוא לנהל את משאבי החומרה, לספק שירותים לתהליכים ול־Threads, ליצור מכונה וירטואלית נוחה לשימוש, ולספק הגנה, אבטחה ובידוד בין תהליכים.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_open_002",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "Software Ecosystem",
+    "type": "OPEN",
+    "question": "מה 'נכלל' ב־Software Ecosystem של מערכת ההפעלה?",
+    "answer": "ה־Software Ecosystem של מערכת ההפעלה כולל:\n\nKernel.\nאוסף תוכנות וספריות, ובהם:\nספריות מערכת (כגון glibc בלינוקס).\nממשקי משתמש (GUI או CLI).\nתוכניות מערכת (System Programs).\nתוכניות וכלי שירות (Utilities).\n\nכלומר, מערכת ההפעלה מורכבת מה־Kernel ומכלל הרכיבים הנדרשים להפעלת המערכת, ולא מה־Kernel בלבד.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_open_003",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "רכיבי ה-Kernel",
+    "type": "OPEN",
+    "question": "מה נכלל בליבה, או: הגרעין (Kernel), של מערכת ההפעלה?",
+    "answer": "ה־Kernel כולל את הרכיבים הבאים:\n\nניהול תהליכים (Process Management).\nניהול הזיכרון הראשי (Main Memory Management).\nניהול קבצים (File Management).\nניהול מערכת קלט/פלט (I/O System Management).\nניהול אחסון משני (Secondary Storage Management).\nרישות (Networking).\nמערכת הגנה (Protection System).\nטיפול בשגיאות ובתקלות.\nזיהוי וטיפול באובדן, בבזבוז ובניצול יתר של משאבים, כולל מניעת מתקפות DoS.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_open_004",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מערכת הפעלה ו-Kernel",
+    "type": "OPEN",
+    "question": "מה ההבדל בין המושג \"מערכת הפעלה\" לבין המושג Kernel?",
+    "answer": "מערכת ההפעלה היא מערכת תוכנה שלמה הכוללת את ה־Kernel, תוכניות מערכת, ספריות, ממשקי משתמש וכלי שירות. לעומתה, ה־Kernel הוא המרכיב המרכזי של מערכת ההפעלה, הפועל ב־Kernel Space ומנהל את החומרה, המשאבים והשירותים לתהליכים ול־Threads באמצעות קריאות מערכת (System Calls).",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_open_005",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "Kernel Space ו-User Space",
+    "type": "OPEN",
+    "question": "מה ההבדל בין Kernel Space לבין User Space?",
+    "answer": "Kernel Space הוא מרחב הזיכרון שבו רץ ה־Kernel במצב Kernel Mode, עם גישה מלאה לחומרה ולכל משאבי המערכת.\n\nUser Space הוא מרחב הזיכרון שבו רצות תוכניות המשתמש, הספריות ותוכניות המערכת. לתוכניות אלו אין גישה ישירה לחומרה, והן מקבלות שירותים מה־Kernel באמצעות System Calls.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_open_006",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "Kernel Mode ו-User Mode",
+    "type": "OPEN",
+    "question": "מה ההבדל בין Kernel Mode לבין User Mode?",
+    "answer": "Kernel Mode הוא מצב הפעולה שבו המעבד מריץ את קוד ה־Kernel ברמת ההרשאות הגבוהה ביותר (Ring 0), עם גישה מלאה לחומרה ולמשאבי המערכת.\n\nUser Mode הוא מצב הפעולה שבו המעבד מריץ תוכניות משתמש. במצב זה אין גישה ישירה לחומרה או לפקודות מיוחדות. כאשר תוכנית זקוקה לשירות של מערכת ההפעלה, היא מבצעת System Call, המעביר את המעבד זמנית ל־Kernel Mode, ולאחר סיום הפעולה חוזר ל־User Mode.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_001",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהי ההגדרה המדויקת ביותר של מערכת הפעלה מודרנית?\n\nא. תוכנה יחידה שמטרתה לנהל רק את המעבד והזיכרון הראשי במחשב.\nב. שכבת תוכנה המהווה שכבת תיווך בין החומרה לבין משתמשים ויישומים, ומספקת הפשטה ושירותים.\nג. תוכנה שמאפשרת רק הפעלת ממשק גרפי למשתמש.\nד. אוסף מנהלי התקנים בלבד שמאפשרים תקשורת עם רכיבי החומרה.",
+    "answer": "ב. שכבת תוכנה המהווה שכבת תיווך בין החומרה לבין משתמשים ויישומים, ומספקת הפשטה ושירותים.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_002",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מדוע ניתן לומר שמערכת ההפעלה מהווה שכבת Abstraction Layer?\n\nא. מכיוון שהיא מחליפה את הצורך במעבד פיזי במחשב.\nב. מכיוון שהיא מאפשרת למשתמש וליישומים לעבוד מול ממשקים נוחים במקום מול מורכבות החומרה ישירות.\nג. מכיוון שהיא מבצעת את כל קוד המשתמש במקום המעבד.\nד. מכיוון שהיא מונעת לחלוטין שימוש בזיכרון וירטואלי.",
+    "answer": "ב. מכיוון שהיא מאפשרת למשתמש וליישומים לעבוד מול ממשקים נוחים במקום מול מורכבות החומרה ישירות.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_003",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה מהבאים מתאר בצורה הנכונה ביותר את משמעות המושג System Eco Software של מערכת ההפעלה?\n\nא. רק קוד ה־Kernel שרץ במצב Kernel Mode.\nב. רק תוכניות המשתמש שהותקנו לאחר התקנת מערכת ההפעלה.\nג. מכלול הרכיבים התוכנתיים הכולל Kernel, ספריות, תוכניות מערכת וממשקי משתמש.\nד. החומרה שעליה מערכת ההפעלה מותקנת.",
+    "answer": "ג. מכלול הרכיבים התוכנתיים הכולל Kernel, ספריות, תוכניות מערכת וממשקי משתמש.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_004",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה מהרכיבים הבאים אינו חלק ממערכת ההפעלה לפי ההגדרה הרחבה?\n\nא. Kernel.\nב. ספריות מערכת כגון glibc.\nג. ממשקי משתמש כגון GUI או CLI.\nד. תוכנית משחק שהמשתמש התקין לאחר התקנת מערכת ההפעלה.",
+    "answer": "ד. תוכנית משחק שהמשתמש התקין לאחר התקנת מערכת ההפעלה.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_005",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה ההבדל בין Kernel לבין מערכת ההפעלה כולה?\n\nא. אין הבדל, אלו שני שמות לאותו רכיב.\nב. Kernel הוא כל התוכנות במחשב, בעוד מערכת ההפעלה היא רק החומרה.\nג. Kernel הוא רכיב מרכזי בתוך מערכת ההפעלה, אך מערכת ההפעלה כוללת גם רכיבים נוספים כמו ספריות ותוכניות מערכת.\nד. מערכת ההפעלה רצה רק ב־Kernel Space ואילו Kernel רץ רק ב־User Space.",
+    "answer": "ג. Kernel הוא רכיב מרכזי בתוך מערכת ההפעלה, אך מערכת ההפעלה כוללת גם רכיבים נוספים כמו ספריות ותוכניות מערכת.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_006",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהו התפקיד המרכזי ביותר של ה־Kernel?\n\nא. לספק סביבת עבודה מלאה הכוללת תוכנות משתמש.\nב. ליצור מכונה אבסטרקטית/וירטואלית עבור Processes ו־Threads.\nג. להחליף את כל תוכניות המשתמש במערכת.\nד. לבצע קומפילציה של תוכניות משתמש.",
+    "answer": "ב. ליצור מכונה אבסטרקטית/וירטואלית עבור Processes ו־Threads.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_007",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "כאשר אומרים שה־Kernel יוצר \"מכונה פרטית\" לכל Process, הכוונה היא:\n\nא. שכל Process מקבל מחשב פיזי נפרד.\nב. שכל Process מקבל סביבת עבודה מופשטת הכוללת משאבים כמו CPU, MM ו־NVM בצורה שנראית פרטית עבורו.\nג. שכל Process מקבל Kernel משלו.\nד. שכל Process רץ תמיד על Core ייעודי.",
+    "answer": "ב. שכל Process מקבל סביבת עבודה מופשטת הכוללת משאבים כמו CPU, MM ו־NVM בצורה שנראית פרטית עבורו.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_008",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מדוע נדרשת שכבת הפשטה של מערכת ההפעלה?\n\nא. כדי לאפשר שימוש בחומרה רק למתכנתי Kernel.\nב. כדי להסתיר מהמשתמש ומהיישומים את המורכבות הנמוכה של החומרה.\nג. כדי למנוע לחלוטין גישה לזיכרון.\nד. כדי להחליף את הצורך בתוכניות משתמש.",
+    "answer": "ב. כדי להסתיר מהמשתמש ומהיישומים את המורכבות הנמוכה של החומרה.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_009",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה מהבאים נכון לגבי Kernel?\n\nא. הוא תוכנית שרצה רק בזמן התקנת מערכת ההפעלה.\nב. הוא הרכיב המרכזי במערכת ההפעלה ופועל ברמת הרשאות גבוהה ביותר של החומרה.\nג. הוא חלק מממשק המשתמש בלבד.\nד. הוא תמיד רץ במצב User Mode.",
+    "answer": "ב. הוא הרכיב המרכזי במערכת ההפעלה ופועל ברמת הרשאות גבוהה ביותר של החומרה.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_010",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהו ההבדל העיקרי בין User Space לבין Kernel Space?\n\nא. User Space מיועד רק לחומרה ו־Kernel Space רק למשתמשים.\nב. User Space הוא המקום שבו רצות תוכניות משתמש, בעוד Kernel Space מיועד לקוד ה־Kernel.\nג. אין שום הבדל ביניהם במערכת הפעלה מודרנית.\nד. Kernel Space מכיל רק קבצי משתמש.",
+    "answer": "ב. User Space הוא המקום שבו רצות תוכניות משתמש, בעוד Kernel Space מיועד לקוד ה־Kernel.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_011",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה מהבאים ירוץ בדרך כלל ב־User Space?\n\nא. קוד ניהול הזיכרון של ה־Kernel.\nב. Scheduler של מערכת ההפעלה.\nג. תוכנת Chrome.\nד. טיפול בפסיקות חומרה בתוך ה־Kernel.",
+    "answer": "ג. תוכנת Chrome.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_012",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה מהבאים ירוץ ב־Kernel Space?\n\nא. תוכנית Word של משתמש.\nב. קוד Kernel שמנהל את הזיכרון הראשי.\nג. תוכנית Python רגילה.\nד. משחק מחשב שהותקן על ידי המשתמש.",
+    "answer": "ב. קוד Kernel שמנהל את הזיכרון הראשי.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_013",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהו Kernel Mode?\n\nא. מצב שבו המעבד מבצע קוד בעל הרשאות גבוהות המאפשר גישה למשאבי מערכת קריטיים.\nב. מצב שבו המשתמש מפעיל תוכנית רגילה.\nג. מצב שבו אין גישה לזיכרון.\nד. מצב שבו המעבד כבוי.",
+    "answer": "א. מצב שבו המעבד מבצע קוד בעל הרשאות גבוהות המאפשר גישה למשאבי מערכת קריטיים.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_014",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מדוע תוכניות משתמש אינן רצות ב־Kernel Mode?\n\nא. כי הן אינן משתמשות במעבד.\nב. כדי למנוע מתוכניות רגילות לבצע פעולות מסוכנות ולפגוע במערכת.\nג. כי Kernel Mode איטי יותר.\nד. כי User Mode אינו משתמש בזיכרון.",
+    "answer": "ב. כדי למנוע מתוכניות רגילות לבצע פעולות מסוכנות ולפגוע במערכת.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_015",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה משפט נכון לגבי קוד שאינו חלק מה־Kernel?\n\nא. כל קוד שאינו Kernel חייב לרוץ ב־Kernel Mode.\nב. קוד של ספריות ותוכניות מערכת רבות רץ ב־User Mode.\nג. כל תוכנית משתמש היא חלק ממערכת ההפעלה.\nד. אין תוכניות שרצות ב־User Space.",
+    "answer": "ב. קוד של ספריות ותוכניות מערכת רבות רץ ב־User Mode.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_016",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה ההבדל הפונקציונלי בין OS לבין Kernel?\n\nא. Kernel מספק סביבת עבודה מלאה למשתמשים, ו־OS מנהל רק חומרה.\nב. OS כולל Kernel ורכיבים נוספים ומספק סביבת עבודה מלאה, בעוד Kernel אחראי בעיקר על הפשטה וניהול חומרה.\nג. Kernel ו־OS זהים לחלוטין.\nד. OS רץ רק ב־Kernel Mode.",
+    "answer": "ב. OS כולל Kernel ורכיבים נוספים ומספק סביבת עבודה מלאה, בעוד Kernel אחראי בעיקר על הפשטה וניהול חומרה.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_017",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה מהבאים הוא דוגמה לרכיב שאינו Kernel אך כן חלק ממערכת ההפעלה?\n\nא. Scheduler.\nב. Memory Manager.\nג. Bash.\nד. מנהל פסיקות חומרה.",
+    "answer": "ג. Bash.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_018",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה מהמשפטים הבאים נכון ביותר?\n\nא. כל תוכנה שמותקנת במחשב היא חלק ממערכת ההפעלה.\nב. רק Kernel נחשב מערכת הפעלה.\nג. מערכת הפעלה כוללת Kernel ורכיבים נוספים, אך לא כל תוכנה שמותקנת במחשב.\nד. מערכת הפעלה אינה כוללת ספריות.",
+    "answer": "ג. מערכת הפעלה כוללת Kernel ורכיבים נוספים, אך לא כל תוכנה שמותקנת במחשב.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_019",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "כאשר Process מבקש שירות מה־Kernel, כיצד מתבצעת האינטראקציה?\n\nא. באמצעות שינוי ישיר של החומרה על ידי המשתמש.\nב. באמצעות System Calls.\nג. באמצעות התקנת Kernel חדש.\nד. באמצעות מעבר קבוע ל־User Space.",
+    "answer": "ב. באמצעות System Calls.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  },
+  {
+    "id": "flow1_mcq_020",
+    "source": "flow",
+    "sourceNumber": 1,
+    "topic": "מבוא למערכות הפעלה",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה מהבאים מתאר נכון את היחס בין Kernel Space לבין User Space?\n\nא. שניהם מכילים רק תוכניות משתמש.\nב. Kernel Space מכיל את קוד הליבה, ו־User Space מכיל יישומים ותוכניות משתמש.\nג. Kernel Space קיים רק במערכות ישנות.\nד. User Space מאפשר גישה מלאה לכל החומרה.",
+    "answer": "ב. Kernel Space מכיל את קוד הליבה, ו־User Space מכיל יישומים ותוכניות משתמש.",
+    "explanation": "שאלה מתוך Flow הרצאה 1."
+  }
+]

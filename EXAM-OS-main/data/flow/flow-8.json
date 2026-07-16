@@ -1,0 +1,222 @@
+[
+    {
+    "id": "flow8_mcq_001",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהו ההבדל המרכזי בין מערכת עם Single Core לבין מערכת עם Multi-core CPU?\n\nא. במערכת Multi-core קיימים מספר Cores שיכולים לבצע הוראות במקביל.\nב. במערכת Multi-core אין צורך ב־Kernel.\nג. במערכת Single Core אין Processes.\nד. במערכת Multi-core אין צורך ב־Scheduler.",
+    "answer": "א. במערכת Multi-core קיימים מספר Cores שיכולים לבצע הוראות במקביל.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_002",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "כיצד מעבר ממערכת Single Core למערכת Multi-core משפיע על תפקיד ה־Kernel?\n\nא. ה־Kernel אינו צריך יותר לנהל Tasks.\nב. ה־Kernel צריך לנהל הקצאת Tasks למספר Cores ולתאם ביניהם.\nג. ה־Kernel מפסיק להשתמש ב־Process Manager.\nד. ה־Kernel מעביר את כל האחריות למשתמש.",
+    "answer": "ב. ה־Kernel צריך לנהל הקצאת Tasks למספר Cores ולתאם ביניהם.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_003",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "במערכת Multi-core, מה יכול לקרות בפועל?\n\nא. מספר Tasks יכולים להיות במצב Running בו־זמנית על Cores שונים.\nב. רק Task אחד יכול להיות Running בכל רגע.\nג. כל Tasks חייבים לעבור דרך אותו Core.\nד. Scheduler אינו נדרש.",
+    "answer": "א. מספר Tasks יכולים להיות במצב Running בו־זמנית על Cores שונים.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_004",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהו התפקיד של Scheduler במערכת Multi-core?\n\nא. לבחור אילו Tasks ירוצו ועל אילו Cores הם יוקצו.\nב. ליצור Cores חדשים בזמן ריצה.\nג. להחליף את מערכת ההפעלה.\nד. לנהל רק קבצים.",
+    "answer": "א. לבחור אילו Tasks ירוצו ועל אילו Cores הם יוקצו.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_005",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מדוע Scheduling במערכת Multi-core מורכב יותר מאשר ב־Single Core?\n\nא. משום שה־Scheduler צריך לקבל החלטות גם לגבי חלוקת Tasks בין מספר Cores.\nב. משום שאין יותר צורך בניהול Tasks.\nג. משום שה־Kernel אינו רץ במערכת כזו.\nד. משום שאין צורך ב־Context Switch.",
+    "answer": "א. משום שה־Scheduler צריך לקבל החלטות גם לגבי חלוקת Tasks בין מספר Cores.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_006",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה היתרון המרכזי של Multi-core CPU?\n\nא. אפשרות לבצע עבודה במקביל באמצעות מספר יחידות ביצוע.\nב. ביטול הצורך בזיכרון ראשי.\nג. ביטול הצורך במערכת הפעלה.\nד. הרצת כל התוכניות ב־Kernel Mode.",
+    "answer": "א. אפשרות לבצע עבודה במקביל באמצעות מספר יחידות ביצוע.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_007",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "במערכת עם ארבעה Cores, איזה מצב אפשרי?\n\nא. ארבעה Tasks יכולים להתבצע במקביל מבחינת CPU.\nב. רק Task אחד יכול לקבל CPU.\nג. כל Task חייב לקבל Core קבוע.\nד. אין צורך ב־Scheduler.",
+    "answer": "א. ארבעה Tasks יכולים להתבצע במקביל מבחינת CPU.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_008",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהו אחד האתגרים המרכזיים של Kernel בסביבה Multi-core?\n\nא. ניהול סנכרון בין Tasks שרצים במקביל.\nב. ביטול ניהול הזיכרון.\nג. הפסקת השימוש ב־Threads.\nד. ביטול Process Manager.",
+    "answer": "א. ניהול סנכרון בין Tasks שרצים במקביל.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_009",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מדוע מערכת Multi-core דורשת מנגנוני Synchronization?\n\nא. משום שמספר Tasks יכולים לגשת לאותו משאב במקביל.\nב. משום שאין יותר משאבים משותפים.\nג. משום ש־CPU אינו מבצע הוראות.\nד. משום שאין צורך ב־Kernel.",
+    "answer": "א. משום שמספר Tasks יכולים לגשת לאותו משאב במקביל.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_010",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה עלול לקרות כאשר שני Cores ניגשים לאותו משאב ללא מנגנון סנכרון מתאים?\n\nא. עלולה להיווצר Race Condition.\nב. תמיד מתקבלת ביצועים טובים יותר.\nג. ה־Kernel נמחק.\nד. אין שום השפעה.",
+    "answer": "א. עלולה להיווצר Race Condition.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_011",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה ההבדל בין Parallelism במערכת Multi-core לבין Time Sharing ב־Single Core?\n\nא. Parallelism מאפשר ביצוע אמיתי במקביל על מספר Cores, בעוד Time Sharing מחלק זמן CPU בין Tasks.\nב. אין הבדל ביניהם.\nג. Time Sharing אפשרי רק ב־Multi-core.\nד. Parallelism אינו קשור ל־CPU.",
+    "answer": "א. Parallelism מאפשר ביצוע אמיתי במקביל על מספר Cores, בעוד Time Sharing מחלק זמן CPU בין Tasks.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_012",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "במערכת Single Core עם מספר Tasks:\n\nא. ה־Kernel משתמש ב־Scheduling ו־Context Switch כדי ליצור תחושה של ריבוי ביצוע.\nב. כל Tasks רצים באמת במקביל.\nג. אין צורך ב־Scheduler.\nד. כל Task מקבל Core נפרד.",
+    "answer": "א. ה־Kernel משתמש ב־Scheduling ו־Context Switch כדי ליצור תחושה של ריבוי ביצוע.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_013",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "במערכת Multi-core עם מספר Tasks:\n\nא. חלק מה־Tasks יכולים לרוץ במקביל על Cores שונים.\nב. כל Tasks חייבים להמתין לאותו Core.\nג. Context Switch אינו קיים כלל.\nד. אין צורך בניהול משאבים.",
+    "answer": "א. חלק מה־Tasks יכולים לרוץ במקביל על Cores שונים.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_014",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה רכיבים ב־Kernel מושפעים במיוחד ממעבר ל־Multi-core?\n\nא. Process Manager ו־Scheduler.\nב. ממשק המשתמש בלבד.\nג. קובץ ELF בלבד.\nד. ספריות משתמש בלבד.",
+    "answer": "א. Process Manager ו־Scheduler.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_015",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מהו השינוי המרכזי בתפקיד Scheduler במערכת Multi-core?\n\nא. מעבר מניהול תור אחד של Tasks לניהול החלטות לגבי מספר יחידות ביצוע.\nב. הפסקת ניהול Tasks.\nג. החלפת Kernel.\nד. ביטול מצבי Task.",
+    "answer": "א. מעבר מניהול תור אחד של Tasks לניהול החלטות לגבי מספר יחידות ביצוע.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_016",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה נכון לגבי Context Switch במערכת Multi-core?\n\nא. עדיין נדרש Context Switch, אך הוא מתבצע כחלק מניהול מספר Cores.\nב. Context Switch אינו קיים יותר.\nג. Context Switch מתבצע רק ב־User Space.\nד. Context Switch מחליף מעבד פיזי.",
+    "answer": "א. עדיין נדרש Context Switch, אך הוא מתבצע כחלק מניהול מספר Cores.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_017",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מדוע Multi-core הופך את ניהול המשאבים למורכב יותר?\n\nא. משום שיותר מ־Core אחד יכול לבצע פעולות במקביל ולגשת למשאבים משותפים.\nב. משום שאין צורך בזיכרון.\nג. משום שאין Tasks.\nד. משום שאין Kernel.",
+    "answer": "א. משום שיותר מ־Core אחד יכול לבצע פעולות במקביל ולגשת למשאבים משותפים.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_018",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה משפט נכון לגבי Process Manager בסביבה Multi-core?\n\nא. הוא עדיין אחראי על ניהול Tasks אך צריך להתחשב במספר Cores.\nב. הוא אינו נדרש יותר.\nג. הוא הופך להיות תוכנית משתמש.\nד. הוא מנהל רק קבצים.",
+    "answer": "א. הוא עדיין אחראי על ניהול Tasks אך צריך להתחשב במספר Cores.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_019",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "מה מאפשר ל־Kernel לנצל Multi-core CPU?\n\nא. הקצאה וניהול של Tasks על פני מספר Cores.\nב. ביטול Scheduler.\nג. ביטול Threads.\nד. הרצת כל הקוד ב־User Mode.",
+    "answer": "א. הקצאה וניהול של Tasks על פני מספר Cores.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  },
+  {
+    "id": "flow8_mcq_020",
+    "source": "flow",
+    "sourceNumber": 8,
+    "topic": "The Kernel & Multi-core CPUs",
+    "type": "MCQ",
+    "hasParts": false,
+    "question": "איזה משפט מסכם נכון את ההבדל בין Single Core ל־Multi-core מבחינת Kernel?\n\nא. אותם מנגנונים בסיסיים קיימים, אך הניהול הופך למורכב בגלל מקביליות אמיתית.\nב. אין צורך יותר ב־Kernel.\nג. Process Manager אינו רלוונטי.\nד. אין צורך במנגנוני סנכרון.",
+    "answer": "א. אותם מנגנונים בסיסיים קיימים, אך הניהול הופך למורכב בגלל מקביליות אמיתית.",
+    "explanation": "שאלה מתוך Flow הרצאה 8."
+  }
+]
